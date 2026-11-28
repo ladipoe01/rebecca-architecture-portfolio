@@ -66,3 +66,23 @@ button,a{-webkit-tap-highlight-color:transparent}
 
 /* Keep portfolio imagery clean and unfiltered. */
 .project-image img,.dialog-hero,.dialog-gallery img,.interlude-image,.profile-photo img{filter:none!important;image-rendering:auto}
+
+/* Project dialogs: labelled sections, one line of text each. */
+.dialog-section{margin-top:42px}
+.dialog-section h4{font-size:8px;letter-spacing:.17em;color:var(--muted);margin:0 0 18px;padding-top:24px;border-top:1px solid var(--line)}
+.dialog-section .section-note{font-size:12px;line-height:1.9;color:#62645c;max-width:680px;margin:0 0 18px}
+.dialog-gallery{margin-top:0}
+.dialog-gallery figure{margin:0}
+.dialog-gallery figcaption{font-size:9px;letter-spacing:.06em;color:var(--muted);margin-top:9px}
+
+/* Craft section: sketches, physical models, 3D renders. */
+.craft{padding-top:60px;padding-bottom:140px}
+.craft-group{margin-top:70px}
+.craft-group h3{font:500 clamp(30px,3.4vw,46px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 10px}
+.craft-group h3 em{color:var(--olive)}
+.craft-group>p{font-size:11px;line-height:1.8;color:var(--muted);margin:0 0 26px;max-width:520px}
+.craft-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.craft-grid figure{margin:0}
+.craft-grid img{width:100%;height:300px;object-fit:cover;display:block;background:#d8d6cf}
+.craft-grid--sketches img{object-fit:contain;background:var(--paper2);padding:12px}
+@media(max-width:760px){.craft-grid{grid-template-columns:1fr 1fr;gap:8px}.craft-grid img{height:190px}}
