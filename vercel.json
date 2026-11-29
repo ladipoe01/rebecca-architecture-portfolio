@@ -38,7 +38,7 @@
           "value": ".*(LinkedInBot|linkedinbot|facebookexternalhit|Twitterbot|twitterbot|Slackbot|slackbot|TelegramBot|telegrambot|WhatsApp|whatsapp|Discordbot|discordbot|Googlebot|googlebot|bingbot|Applebot).*"
         }
       ],
-      "destination": "/portfolio.html"
+      "destination": "/portfolio"
     },
     {
       "source": "/Olakanmi-Rebecca-Portfolio.pdf",
